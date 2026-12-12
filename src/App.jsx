@@ -1,8 +1,8 @@
 import React from "react";
 import "./App.css";
 
-const PHONE = "966554916491";
-const PHONE_DISPLAY = "+966 55 491 6491";
+const PHONE = "966 50 164 5334";
+const PHONE_DISPLAY = "+966 50 164 5334";
 
 const services = [
   { number: "01", icon: "◉", title: "معالجة البيارات", description: "حلول فعّالة لمعالجة البيارات والتعامل مع مشكلات الصرف الصحي باحترافية." },
